@@ -1,0 +1,6 @@
+{
+  "name": "Z Embroidery",
+  "description": "Production full-stack handcrafted embroidery e-commerce platform with custom design order engine, quote workflow, and admin management dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
